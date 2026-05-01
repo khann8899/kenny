@@ -1,0 +1,38 @@
+# Secrets — NEVER commit these
+config.json
+users.json
+subscribers.json
+live_position.json
+*.log
+kenny.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+.venv/
+*.egg-info/
+
+# Backups
+*.bak
+bot/main.py.bak
+
+# Backtest outputs (large + regeneratable)
+backtest/data/*.parquet
+
+# Frontend build artifacts
+dashboard/node_modules/
+dashboard/dist/
+server/dashboard/dist/
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# Backtest scratchpad (we wrote it for one-time profiling)

@@ -1,0 +1,18 @@
+{
+  "binance_api_key": "YOUR_BINANCE_API_KEY_HERE",
+  "binance_api_secret": "YOUR_BINANCE_API_SECRET_HERE",
+  "telegram_token": "YOUR_TELEGRAM_BOT_TOKEN_HERE",
+  "strategy": {
+    "ema_fast": 21,
+    "ema_slow": 55,
+    "rsi_overbought": 75,
+    "rsi_oversold": 25,
+    "volume_multiplier": 1.1,
+    "atr_sl_multiplier": 1.2,
+    "rr_ratio": 2.0,
+    "chop_threshold": 0.15,
+    "pullback_required": false,
+    "trade_direction": "both",
+    "risk_pct": 10.0
+  }
+}
